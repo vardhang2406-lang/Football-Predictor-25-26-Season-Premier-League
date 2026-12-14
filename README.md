@@ -27,5 +27,5 @@ The prediction system utilises an XGBoost classification model alongside a custo
 
 The files included in this repository are:
 
-- XGBoost Model Code: Contains the custom data preprocessing pipeline and the implementation of the XGBoost classification model.
-- Streamlit Deployment Code: Contains the implementation of the interactive user interface and the integration of the trained machine learning model into a locally deployed application.
+**main_model** : Contains the custom data preprocessing pipeline and the implementation of the XGBoost classification model. 
+**main_app** : Contains the implementation of the interactive user interface and the integration of the trained machine learning model into a locally deployed application done using Streamlit. 
